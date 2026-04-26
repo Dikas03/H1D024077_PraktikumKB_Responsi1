@@ -56,3 +56,4 @@ Menggunakan metode **Forward Chaining** sederhana dengan pohon keputusan (*Decis
 | **Styling** | Tailwind CSS v3 (via CDN) |
 | **Font & Icon** | Google Fonts (Inter), FontAwesome 6 |
 | **Hosting** | GitHub Pages |
+https://github.com/Dikas03/H1D024077_PraktikumKB_Responsi1
